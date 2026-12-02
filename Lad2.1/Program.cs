@@ -61,5 +61,4 @@ else
 }
 Console.WriteLine("Вариант 3: a=2.5, b=1.2, z=" + z3);
 Console.WriteLine("y = " + y3);
-Console.ReadKey();
     
